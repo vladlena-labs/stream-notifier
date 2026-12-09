@@ -1,0 +1,30 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+config.local.*
+config.json
+credentials.json
+secrets.json
+*.token
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+*.log
+backups/
+
+# Runtime data and private settings
+data/
+*.sqlite*
+*.db
+*.dpapi
+*.session
+draft.txt
+*.local.json
+*.bak
+.DS_Store
